@@ -71,6 +71,7 @@ import 'package:result_dart/result_dart.dart';
 
 class FloraCodexSearcher extends SpeciesSearcher {
   final UserSettingRepository _userSettingRepository;
+  final http.Client _client;
   final String baseUrl = "https://api.floracodex.com";
   final String version = "/v1/";
   String? _apiKey;
@@ -78,7 +79,9 @@ class FloraCodexSearcher extends SpeciesSearcher {
 
   FloraCodexSearcher({
     required UserSettingRepository userSettingRepository,
-  }) : _userSettingRepository = userSettingRepository;
+    http.Client? client,
+  })  : _userSettingRepository = userSettingRepository,
+        _client = client ?? http.Client();
 
   void setKey(String? key) {
     _apiKey = key;
@@ -99,7 +102,7 @@ class FloraCodexSearcher extends SpeciesSearcher {
 
     final String url =
         "$baseUrl$version/species/search?q=$term&limit=$limit&page=0&key=$_apiKey";
-    final http.Response response = await http.get(Uri.parse(url));
+    final http.Response response = await _client.get(Uri.parse(url));
     if (response.statusCode != 200) {
       return Failure(Exception("Error while loading species from Flora Codex"));
     }
@@ -169,7 +172,7 @@ class FloraCodexSearcher extends SpeciesSearcher {
 
   Future<Result<SpeciesCompanion>> _getSpecies(String id) async {
     String url = "$baseUrl$version/species/$id?key=$_apiKey";
-    http.Response response = await http.get(Uri.parse(url));
+    http.Response response = await _client.get(Uri.parse(url));
     if (response.statusCode != 200) {
       return Failure(Exception("Error while loading species from Flora Codex"));
     }
@@ -207,7 +210,7 @@ class FloraCodexSearcher extends SpeciesSearcher {
 
   Future<Result<List<SpeciesSynonymsCompanion>>> _getSynonyms(String id) async {
     String url = "$baseUrl$version/species/$id?key=$_apiKey";
-    http.Response response = await http.get(Uri.parse(url));
+    http.Response response = await _client.get(Uri.parse(url));
     if (response.statusCode != 200) {
       return Failure(
           Exception("Error while loading species synonyms from Flora Codex"));

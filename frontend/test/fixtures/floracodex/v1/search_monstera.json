@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "id": "609e2c34ca233f0aecfa9707",
+      "author": "Schott",
+      "common_name": "Adanson's Monstera",
+      "slug": "609e2c34ca233f0aecfa9707",
+      "scientific_name": "Monstera adansonii",
+      "status": "ACCEPTED",
+      "rank": "SPECIES",
+      "family": "Araceae",
+      "genus": "Monstera",
+      "genus_id": "609cccffb0f222c82c6204fe",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21333744/original.jpg",
+      "links": {
+        "self": "/v1/species/609e2c34ca233f0aecfa9707",
+        "genus": "/v1/species/609cccffb0f222c82c6204fe",
+        "plant": "/v1/plants/609e2c34ca233f0aecfa9707"
+      },
+      "meta": {
+        "last_modified": "2021-06-08T06:49:56.226Z"
+      }
+    },
+    {
+      "id": "609cccffb0f222c82c6204fe",
+      "author": "Adans.",
+      "slug": "609cccffb0f222c82c6204fe",
+      "scientific_name": "Monstera",
+      "status": "ACCEPTED",
+      "rank": "GENUS",
+      "family": "Araceae",
+      "genus": "Monstera",
+      "genus_id": "609cccffb0f222c82c6204fe",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73638885/original.jpg",
+      "links": {
+        "self": "/v1/species/609cccffb0f222c82c6204fe",
+        "genus": "/v1/species/609cccffb0f222c82c6204fe",
+        "plant": "/v1/plants/609cccffb0f222c82c6204fe"
+      },
+      "meta": {
+        "last_modified": "2021-06-08T06:15:14.336Z"
+      }
+    },
+    {
+      "id": "609e28e2ca233f0aecfa8bbd",
+      "author": "Liebm.",
+      "common_name": "Tarovine",
+      "slug": "609e28e2ca233f0aecfa8bbd",
+      "scientific_name": "Monstera deliciosa",
+      "status": "ACCEPTED",
+      "rank": "SPECIES",
+      "family": "Araceae",
+      "genus": "Monstera",
+      "genus_id": "609cccffb0f222c82c6204fe",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74267/original.jpg",
+      "links": {
+        "self": "/v1/species/609e28e2ca233f0aecfa8bbd",
+        "genus": "/v1/species/609cccffb0f222c82c6204fe",
+        "plant": "/v1/plants/609e28e2ca233f0aecfa8bbd"
+      },
+      "meta": {
+        "last_modified": "2021-06-08T06:34:03.150Z"
+      }
+    }
+  ],
+  "self": "/v1/species/search?q=monstera&limit=5&page=0&key=REDACTED",
+  "first": "/v1/species/search?q=monstera&limit=5&page=1&key=REDACTED",
+  "next": "/v1/species/search?q=monstera&limit=5&page=1&key=REDACTED",
+  "last": "/v1/species/search?q=monstera&limit=5&page=1&key=REDACTED",
+  "meta": {
+    "total": 3
+  }
+}

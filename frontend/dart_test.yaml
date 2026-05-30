@@ -1,0 +1,8 @@
+# Test configuration for `flutter test`.
+#
+# The `live` tag marks tests that hit the real FloraCodex API. They self-skip
+# unless a key is provided, so a plain `flutter test` (and CI) never touches the
+# network. Run them explicitly with:
+#   flutter test --tags live --dart-define=FLORACODEX_KEY=<your key>
+tags:
+  live:

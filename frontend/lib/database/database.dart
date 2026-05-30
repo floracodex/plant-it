@@ -158,6 +158,10 @@ class NotificationTranslations extends Table {
 class AppDatabase extends _$AppDatabase {
   AppDatabase() : super(_openConnection());
 
+  /// Test-only: inject an in-memory executor (e.g. `NativeDatabase.memory()`)
+  /// instead of the file-backed connection. Not used in production.
+  AppDatabase.forTesting(super.e);
+
   @override
   int get schemaVersion => 1;
 

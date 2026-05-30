@@ -1,0 +1,7 @@
+{
+  "data": [],
+  "self": "/v1/species/search?q=zzzqxqxqzznotarealplant&limit=5&page=0&key=REDACTED",
+  "meta": {
+    "total": 0
+  }
+}
